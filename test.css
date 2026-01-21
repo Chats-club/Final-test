@@ -1,0 +1,89 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+/* 2. Tablet/Small Landscape (Your Query) */
+@media screen and (min-width: 355px) {
+  .main-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .container-grid {
+    grid-template-columns: repeat(2, 1fr); /* 2 cột */
+  }
+}
+
+.div {
+  width: 180px;
+  height: 180px;
+  border: 1px solid black;
+  text-align: center;
+  align-content: center;
+  font-size: 28px;
+  border-radius: 20px;
+}
+.container-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  /* gap: 2px 2px; */
+  box-shadow: 2px 2px 2px cornflowerblue;
+  border: 2px solid cornsilk;
+  outline: 3px solid cornflowerblue;
+  outline-offset: 3px 3px;
+  background-color: rgb(239, 215, 215);
+}
+.btn-primary {
+  display: inline;
+  margin-left: 150px;
+}
+.clock {
+  width: 200px;
+  height: 120px;
+  background-color: aqua;
+}
+.move {
+  width: 200px;
+  height: 200px;
+  background-color: rgb(237, 230, 230);
+}
+.main-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 50px;
+  flex-wrap: nowrap;
+}
+h3 {
+  text-align: center;
+}
+p {
+  text-align: center;
+  font-size: 30px;
+}
+h6 {
+  text-align: center;
+}
+.btn-arrow {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.btn-text {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+button {
+  border-radius: 15%;
+  background-color: whitesmoke;
+  font-size: 2rem;
+  color: rgb(72, 2, 163);
+  font-weight: bolder;
+}
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border: 1px solid cornflowerblue;
+}
